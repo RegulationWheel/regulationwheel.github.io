@@ -16,7 +16,7 @@ class RandomisationCounter {
     increment() {
         this.count++;
         if (!this.looped) {
-            if (this.count === 197) {
+            if (this.count === 196) {
                 this.count++;
             } else if (this.count > 206) {
                 this.looped = true;
@@ -26,7 +26,7 @@ class RandomisationCounter {
         this.render();
     }
 
-    render() {
+    render() {N
         const { element, count } = this;
         element.title = `${count} randomisations`;
 
