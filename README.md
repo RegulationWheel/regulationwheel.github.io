@@ -1,6 +1,6 @@
 # Regulation Wheel
 
-[Spin the wheel](https://gabecortez01-a11y.github.io/RegulationWheel/)
+[Spin the wheel](https://regulationwheel.github.io/)
 
 The standalone wheel runs from `index.html` with no build step.
 
