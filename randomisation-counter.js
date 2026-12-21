@@ -26,7 +26,7 @@ class RandomisationCounter {
         this.render();
     }
 
-    render() {N
+    render() {
         const { element, count } = this;
         element.title = `${count} randomisations`;
 
